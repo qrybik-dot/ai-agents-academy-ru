@@ -479,6 +479,38 @@ svg.icon.s26{width:26px;height:26px}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
 }
+
+/* Academy V1/V2: overview story only */
+.aca-story{--route:#d6f3b1;position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;align-items:start;background:#0b1618;border:1px solid #2c4844;border-radius:16px;padding:clamp(22px,2.65vw,38px)}
+.aca-story:before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;pointer-events:none;background-image:linear-gradient(#344b4635 1px,transparent 1px),linear-gradient(90deg,#344b4635 1px,transparent 1px);background-size:32px 32px;mask-image:linear-gradient(90deg,transparent 20%,#000 95%)}
+.aca-story .hero-lead{padding-top:8px}.aca-story .hero-lead h1{font-size:clamp(30px,3.4vw,48px);max-width:none}.aca-story .hero-lead h1 em{color:var(--route)}.aca-story .hero-pill{background:none;border:none;padding:0;color:#c2e1ce;letter-spacing:.07em;font-size:10.5px}.aca-story .hero-buttons .btn:first-child{background:var(--route);color:#152719}.aca-story .hero-lead p{max-width:49ch}.aca-story .hero-buttons{gap:8px}.aca-story .hero-sublink{color:#b8c9c1}
+.aca-story-hint{display:flex;gap:9px;align-items:center;margin:20px 0 0;color:#a3b8b0;font-size:12px}.aca-story-hint:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--route);flex:none}
+.aca-story-cards{display:grid;gap:14px;margin-top:30px}
+.aca-story-card{position:relative;padding:20px 18px;min-height:204px;display:flex;flex-direction:column;justify-content:center;background:#101d1c;border:1px solid #314c43;border-radius:7px;transition:background .3s,border-color .3s;scroll-margin-top:110px}
+.aca-story-card.is-active{background:#172820;border-color:#b8df99}.aca-story-card small{color:#b6dba0;font:11px/1.5 var(--mono);letter-spacing:.04em}.aca-story-card .aca-story-cardno{position:absolute;right:15px;top:13px;color:#9ab5a4}.aca-story-card h3{font-size:20px;margin:8px 0 6px;line-height:1.2;letter-spacing:-.025em}.aca-story-card p{color:#b7c9c1;font-size:13px;margin:0;line-height:1.55}.aca-story-result{margin-top:14px;border-top:1px solid #324a40;padding-top:12px;font-size:12.5px;color:#d8ead2}
+.aca-story-inline{display:none}.aca-story-stage{position:sticky;top:82px;min-width:0;background:#0a1516;border:1px solid #36514c;border-radius:9px;align-self:start;overflow:hidden}
+.aca-story-stagehead,.aca-story-mapkey{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:13px 16px 0;font:10px/1.5 var(--mono);letter-spacing:.04em;color:#a3bdb0}.aca-story-stagehead{text-transform:uppercase}.aca-story-stagehead b{color:var(--route)}
+.aca-story-map{position:relative;height:clamp(185px,17vw,243px);margin:6px 15px 0;background-image:radial-gradient(#49685b60 .8px,transparent .8px);background-size:15px 15px}
+.aca-story-map svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.aca-story-track,.aca-story-line,.aca-story-progress{fill:none;stroke-linecap:round;stroke-linejoin:round}.aca-story-track{stroke:#29433c;stroke-width:11}.aca-story-line{stroke:#66877a;stroke-width:2.5}.aca-story-progress{stroke:var(--route);stroke-width:3.5}.aca-story-token{fill:#e2fac5;stroke:#14291c;stroke-width:2;filter:drop-shadow(0 0 5px #d6f3b155)}
+.aca-story-station{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);background:none;border:0;padding:0;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;z-index:2;color:#d8e6de}
+.aca-story-station .dot{width:27px;height:27px;border-radius:50%;background:#1c332c;border:2px solid #779488;display:grid;place-items:center;font:700 10px var(--mono);transition:background .3s,border-color .3s,transform .3s}
+.aca-story-station.is-past .dot{background:#315844;border-color:var(--route);color:#e4f5d7}.aca-story-station[aria-current=true] .dot{background:var(--route);color:#152719;border-color:var(--route);transform:scale(1.15);box-shadow:0 0 0 5px #d6f3b124}.aca-story-station:hover .dot{border-color:var(--route)}
+.aca-story-station .station-label{position:absolute;top:36px;left:8px;white-space:nowrap;text-align:left;color:#d3e0d9;font-size:11.5px;font-weight:650;line-height:1.25}.aca-story-station:last-child .station-label{left:auto;right:8px;text-align:right}.aca-story-station .station-label small{display:block;font:9px/1.4 var(--mono);color:#a2b9ae;margin-bottom:2px}.aca-story-station[aria-current=true] .station-label{color:var(--route)}
+.aca-story-mapkey{padding:8px 16px 12px;font-size:10px;letter-spacing:0}
+.aca-story-demo{margin:0 12px 0;border:1px solid #354e60;background:#101c28;border-radius:6px;padding:15px;min-height:205px}.aca-story-demotop{display:flex;justify-content:space-between;gap:10px;color:#9dbbd5;font:10px/1.4 var(--mono);letter-spacing:.04em;text-transform:uppercase}.aca-story-demotop strong{color:#cfe4fa}
+.aca-story-scene{padding-top:12px;animation:acaStoryIn .34s cubic-bezier(.22,1,.36,1)}@keyframes acaStoryIn{from{opacity:.25;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}.aca-story-scene h3{font-size:18px;margin:0 0 10px;letter-spacing:-.025em;line-height:1.2}.aca-story-scene p{font-size:12px;line-height:1.45;margin:9px 0 0;color:#b3c5d6}
+.aca-story-slots{display:grid;grid-template-columns:48px 1fr 1fr;gap:5px;align-items:center;font:11px/1.4 var(--mono)}.aca-story-slot{text-align:center;padding:8px 5px;border:1px solid #435b72;background:#1b2c3f}.aca-story-slot.yes{background:#c5e1fc;color:#14283b;border-color:#c5e1fc;font-weight:700}
+.aca-story-contract{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 9px;font-size:11px;align-items:center}.aca-story-contract div,.aca-story-check{padding:7px 8px;border:1px solid #3c5267;background:#1c2c3d;border-radius:3px}.aca-story-contract b,.aca-story-check b{font:700 10px/1.4 var(--mono);color:#c3e6fb}.aca-story-contract b.stop,.aca-story-check b.warn{color:#f3c8a4}
+.aca-story-memory{display:grid;grid-template-columns:minmax(0,1fr) 18px minmax(0,1fr);gap:6px;align-items:center;font-size:11px}.aca-story-memory div{border:1px solid #476176;background:#1a2b3b;padding:9px;border-radius:3px;align-self:stretch}.aca-story-memory strong{display:block;color:#d5e9fa}.aca-story-memory small{display:block;color:#a6bacd;font-size:11px}.aca-story-memory .wide{grid-column:1/-1;color:#a6bacd}.aca-story-checks{display:grid;gap:5px}.aca-story-check{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:11px}.aca-story-check b{color:#c8ecb5}
+.aca-story-controls{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px 12px;flex-wrap:wrap}.aca-story-controls button,.aca-story-controls a{background:#12221f;color:#dbeddf;border:1px solid #456255;border-radius:5px;font-size:12px;font-weight:650;padding:8px 11px;min-height:38px}.aca-story-controls button:hover,.aca-story-controls a:hover{border-color:var(--route);color:var(--route)}.aca-story-controls button:disabled{opacity:.45;cursor:default}.aca-story-controls a{margin-left:auto;border-color:transparent;color:#d6f3b1}.aca-story-skip{display:inline-block;color:#b5cfc0;font-size:12px;text-decoration:underline;text-underline-offset:3px;margin-top:9px}
+@media(max-width:1180px){.aca-story{gap:17px;padding:22px}.aca-story .hero-lead h1{font-size:34px}.aca-story-map{margin-left:12px;margin-right:12px}.aca-story-station .station-label{font-size:10px}.aca-story-controls{gap:4px;padding:8px}.aca-story-controls button,.aca-story-controls a{padding:7px 8px}.aca-story-stagehead{font-size:9px}}
+@media(max-width:760px){.aca-story{display:flex;flex-direction:column;align-items:stretch;gap:17px;padding:19px 14px}.aca-story-left{display:contents}.aca-story .hero-lead{order:0;padding-top:0}.aca-story .hero-lead h1{font-size:32px;line-height:1.08}.aca-story .hero-lead p{font-size:14px;margin-bottom:17px}.aca-story .hero-buttons{flex-direction:row;align-items:stretch;flex-wrap:wrap}.aca-story .hero-buttons .btn{font-size:12px;min-height:42px;padding:8px 10px}.aca-story-stage{order:1;position:sticky;top:67px;z-index:4;align-self:stretch}.aca-story-cards{order:2;margin-top:0;gap:12px}.aca-story-map{height:178px;margin:4px 12px 0}.aca-story-stagehead{padding:10px 12px 0}.aca-story-mapkey{padding:5px 12px;font-size:9px}.aca-story-mapkey span:last-child{display:none}.aca-story-station .station-label{font-size:10px;top:34px}.aca-story-station .dot{width:24px;height:24px}.aca-story-demo{display:none}.aca-story-controls{padding:6px 9px 8px;flex-wrap:nowrap}.aca-story-controls button,.aca-story-controls a{font-size:11px;min-height:36px;padding:6px 8px}.aca-story-card{min-height:0;padding:17px 14px}.aca-story-card h3{font-size:19px}.aca-story-inline{display:block;margin-top:12px;padding:12px;border:1px solid #354e60;background:#101c28;border-radius:5px}.aca-story-inline .aca-story-scene{padding:0;animation:none}.aca-story-inline .aca-story-scene h3{font-size:16px}.aca-story-hint{margin-top:13px}.aca-story-result{margin-top:10px}.aca-story-station:last-child .station-label{right:6px}}
+@media(max-height:700px) and (min-width:761px){.aca-story-stage{position:relative;top:0}}
+@media(max-height:550px) and (max-width:760px){.aca-story-stage{position:relative;top:0}}
+
+.aca-story-station[data-story-step="1"] .station-label{top:auto;bottom:35px;left:8px}
+@media(max-width:390px){.aca-story-station .station-label{font-size:9.5px}.aca-story-station[data-story-step="1"] .station-label{bottom:33px}}
 </style>
 </head>
 <body>
@@ -2626,6 +2658,32 @@ function heading(title,link,url,meta){
  return `<div class="section-heading"><h2>${title}</h2>${link?`<a href="${url}">${link} ${ic('arrow',16)}</a>`:meta?`<span class="sec-meta">${meta}</span>`:''}</div>`;
 }
 
+
+const ACADEMY_STORY=[{"label":"Режим работы","short":"Режим работы","mods":"M0–M1","module":"m0","title":"Найти общий слот","desc":"Сначала выбираем режим: чат, сценарий или агент. Для простого календарного запроса достаточно заданных данных.","result":"Общий слот — 16:00. Встреча 30 минут.","html":"<div class=\"aca-story-slots\"><span></span><span>15:00</span><span>16:00</span><span>Аня</span><div class=\"aca-story-slot yes\">✓</div><div class=\"aca-story-slot yes\">✓</div><span>Борис</span><div class=\"aca-story-slot\">—</div><div class=\"aca-story-slot yes\">✓</div></div><p>Общий слот — 16:00 · 30 минут.</p>"},{"label":"Спецификация и границы","short":"Границы и тесты","mods":"M2–M3","module":"m2","title":"Задать правила до запуска","desc":"Фиксируем критерии готовности, разрешённые действия и то, что агент должен сделать при нехватке данных.","result":"Можно подготовить черновик. Отправка — только после проверки человеком.","html":"<div class=\"aca-story-contract\"><div>Сверить слоты участников</div><b>ЧТЕНИЕ</b><div>Подготовить приглашение</div><b>ЧЕРНОВИК</b><div>Отправить приглашение</div><b class=\"stop\">СТОП</b></div><p>Нет данных о комнате? Не выдумывать.</p>"},{"label":"Стоимость, кейсы, память","short":"Кейсы и память","mods":"M4–M6","module":"m6","title":"Не повторять ошибку","desc":"Смотрим на стоимость принятого результата, разбираем реальные кейсы и сохраняем проверенный опыт для следующего запуска.","result":"Запомнить правило, а не неподтверждённую доступность комнаты.","html":"<div class=\"aca-story-memory\"><div><strong>Опыт</strong><small>Комната не подтверждена</small></div><span>→</span><div><strong>Правило</strong><small>Уточнить перед бронированием</small></div><div class=\"wide\">Следующий запуск: проверить актуальные данные, не угадывать.</div></div><p>Память помогает снизить повторные ошибки.</p>"},{"label":"Пилот с доказательствами","short":"Пилот и приёмка","mods":"M7","module":"m7","title":"Проверить, а не поверить","desc":"На итоговом пилоте сравниваем результат с критериями и подтверждаем его тестами. Если условие не выполнено, результат не принимаем.","result":"В учебном примере черновик готов к проверке; отправки не было.","html":"<div class=\"aca-story-checks\"><div class=\"aca-story-check\"><span>Слот 16:00 подтверждён</span><b>PASS</b></div><div class=\"aca-story-check\"><span>Комната требует проверки</span><b class=\"warn\">УТОЧНИТЬ</b></div><div class=\"aca-story-check\"><span>Отправка без согласия</span><b>0 ДЕЙСТВИЙ</b></div></div><p>Результат — черновик, а не неподтверждённое бронирование.</p>"}];
+const ACADEMY_STORY_PATH='M50 24 H148 Q170 24 170 46 V50 Q170 72 192 72 H355 Q377 72 377 94 V98 Q377 120 355 120 H182 Q160 120 160 142 V168 H450';
+const ACADEMY_STORY_COORDS=[[50,24],[220,72],[290,120],[450,168]];
+let academyStoryCleanup=()=>{};
+function academyStoryScene(s){return '<h3>'+esc(s.title)+'</h3>'+s.html}
+function academyStoryCards(){return '<div class="aca-story-cards">'+ACADEMY_STORY.map((s,i)=>'<article class="aca-story-card" data-story-card="'+i+'"><small>'+s.mods+'</small><small class="aca-story-cardno">0'+(i+1)+' / 04</small><h3>'+esc(s.label)+'</h3><p>'+esc(s.desc)+'</p><div class="aca-story-inline"><div class="aca-story-scene">'+academyStoryScene(s)+'</div></div><div class="aca-story-result">'+esc(s.result)+'</div></article>').join('')+'</div>'}
+function academyStoryStage(){return '<section class="aca-story-stage" aria-label="Интерактивный маршрут обучения"><div class="aca-story-stagehead"><span>Логика курса / от задачи к приёмке</span><b data-story-count>01 / 04</b></div><div class="aca-story-map"><svg viewBox="0 0 500 210" preserveAspectRatio="none" aria-hidden="true"><path class="aca-story-track" d="'+ACADEMY_STORY_PATH+'"/><path class="aca-story-line" d="'+ACADEMY_STORY_PATH+'"/><path class="aca-story-progress" d="'+ACADEMY_STORY_PATH+'"/><circle class="aca-story-token" cx="50" cy="24" r="6"/></svg>'+ACADEMY_STORY.map((s,i)=>'<button type="button" class="aca-story-station" style="--x:'+ACADEMY_STORY_COORDS[i][0]/5+'%;--y:'+ACADEMY_STORY_COORDS[i][1]/2.1+'%" data-story-step="'+i+'" aria-label="Этап '+(i+1)+': '+esc(s.label)+'" aria-current="'+(i===0)+'"><span class="dot">0'+(i+1)+'</span><span class="station-label"><small>'+s.mods+'</small>'+esc(s.short)+'</span></button>').join('')+'</div><div class="aca-story-mapkey"><span>4 этапа · 8 модулей</span><span>Учебный маршрут, не прогресс</span></div><div class="aca-story-demo"><div class="aca-story-demotop"><span>Учебный пример / одна встреча</span><strong data-story-demo-count>01 / 04</strong></div><div class="aca-story-scene" data-story-scene>'+academyStoryScene(ACADEMY_STORY[0])+'</div></div><div class="aca-story-controls"><button type="button" data-story-prev aria-label="Предыдущий этап">← Назад</button><button type="button" data-story-next>Далее →</button><a data-story-link href="'+href('m0')+'">Открыть урок ↗</a></div></section>'}
+function mountAcademyStory(){
+ const root=document.querySelector('.aca-story');if(!root)return;
+ const stage=root.querySelector('.aca-story-stage'),cards=[...root.querySelectorAll('[data-story-card]')],stations=[...root.querySelectorAll('[data-story-step]')],line=root.querySelector('.aca-story-progress'),token=root.querySelector('.aca-story-token'),scene=root.querySelector('[data-story-scene]'),prev=root.querySelector('[data-story-prev]'),next=root.querySelector('[data-story-next]'),motion=window.matchMedia('(prefers-reduced-motion: reduce)');
+ const len=line.getTotalLength(),targets=[0,0,0,len];let current=-1,position=0,raf=0,scrollFrame=0,manualUntil=0,disposed=false;
+ for(let i=1;i<3;i++){let best=Infinity;for(let l=0;l<=len;l+=.5){const p=line.getPointAtLength(l),c=ACADEMY_STORY_COORDS[i],d=(p.x-c[0])**2+(p.y-c[1])**2;if(d<best){best=d;targets[i]=l}}}
+ line.style.strokeDasharray=len+' '+len;
+ function draw(p){position=p;line.style.strokeDashoffset=String(len-p);const xy=line.getPointAtLength(p);token.setAttribute('cx',xy.x);token.setAttribute('cy',xy.y)}
+ function animate(target){cancelAnimationFrame(raf);const from=position,start=performance.now();if(motion.matches){draw(target);return}function frame(t){if(disposed)return;const q=Math.max(0,Math.min(1,(t-start)/750));draw(from+(target-from)*(1-Math.pow(1-q,3)));if(q<1)raf=requestAnimationFrame(frame)}raf=requestAnimationFrame(frame)}
+ function threshold(){return innerWidth<=760?Math.min(innerHeight-85,Math.max(130,stage.getBoundingClientRect().bottom+24)):Math.max(180,innerHeight*.48)}
+ function select(i,manual=false){i=Math.max(0,Math.min(3,i));if(manual){manualUntil=performance.now()+1200;const card=cards[i],y=scrollY+card.getBoundingClientRect().top-(innerWidth<=760?Math.min(innerHeight-90,67+stage.offsetHeight+24):threshold())+8;window.scrollTo({top:Math.max(0,y),behavior:motion.matches?'instant':'smooth'})}
+ if(i===current)return;current=i;const s=ACADEMY_STORY[i];stations.forEach((b,n)=>{b.setAttribute('aria-current',String(n===i));b.classList.toggle('is-past',n<i)});cards.forEach((c,n)=>c.classList.toggle('is-active',n===i));root.querySelector('[data-story-count]').textContent=root.querySelector('[data-story-demo-count]').textContent='0'+(i+1)+' / 04';prev.disabled=i===0;next.textContent=i===3?'Сначала ↺':'Далее →';root.querySelector('[data-story-link]').href=href(s.module);scene.innerHTML=academyStoryScene(s);scene.style.animation='none';void scene.offsetWidth;scene.style.animation='';animate(targets[i])}
+ function onScroll(){if(disposed||scrollFrame)return;scrollFrame=requestAnimationFrame(()=>{scrollFrame=0;if(performance.now()<manualUntil)return;const mark=threshold();let i=0;cards.forEach((card,n)=>{if(card.getBoundingClientRect().top<=mark)i=n});select(i)})}
+ function onClick(e){const b=e.target.closest('[data-story-step],[data-story-prev],[data-story-next]');if(!b)return;if(b.hasAttribute('data-story-step'))select(Number(b.dataset.storyStep),true);else if(b.hasAttribute('data-story-prev'))select(current-1,true);else select((current+1)%4,true)}
+ function onKey(e){if(!e.target.closest('.aca-story-station'))return;let i=current;if(e.key==='ArrowRight'||e.key==='ArrowDown')i=Math.min(3,i+1);else if(e.key==='ArrowLeft'||e.key==='ArrowUp')i=Math.max(0,i-1);else return;e.preventDefault();select(i,true);stations[i].focus({preventScroll:true})}
+ root.addEventListener('click',onClick);root.addEventListener('keydown',onKey);window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);draw(0);select(0);onScroll();
+ academyStoryCleanup=()=>{disposed=true;cancelAnimationFrame(raf);cancelAnimationFrame(scrollFrame);root.removeEventListener('click',onClick);root.removeEventListener('keydown',onKey);window.removeEventListener('scroll',onScroll);window.removeEventListener('resize',onScroll)};
+}
+
 function pageOverview(){
  let week=DATA.weeks.findIndex((w,i)=>(state.weekTasks[i]||[]).length<w.parts.length);
  if(week<0)week=DATA.weeks.length-1;
@@ -2636,7 +2694,8 @@ function pageOverview(){
  const weekDone=(state.weekTasks[week]||[]).length,weekTotal=DATA.weeks[week].parts.length;
  const quizDone=Object.keys(state.quizzes).length;
  return `
- <section class="hero-grid" aria-label="Введение в курс">
+ <section class="aca-story" aria-label="Введение в курс и интерактивный маршрут">
+  <div class="aca-story-left">
   <div class="hero-lead">
    <span class="hero-pill"><span class="hero-pill-dot"></span>Личная образовательная программа · ${modCount} модулей и ${extraCount} углубления</span>
    <h1>Разбираться в агентах.<br><em>Управлять качеством.</em></h1>
@@ -2647,16 +2706,11 @@ function pageOverview(){
     <a class="btn subtle" href="#/маршрут">${ic('path',16)} План на 4 недели</a>
    </div>
    <a class="hero-sublink" href="#/программа">Смотреть полную программу (${modCount} модулей) ${ic('chevron',16)}</a>
+   <p class="aca-story-hint">Прокручивайте страницу или выбирайте станции: схема раскрывает пример шаг за шагом.</p>
   </div>
-  <div class="process-map" aria-label="Схема обучения: четыре шага">
-   <div class="pm-head"><span class="pm-title">Логика курса</span><span class="pm-tag">От задачи к приёмке</span></div>
-   <div class="pm-steps">
-    <a class="pm-step ${!completed('m0')?'is-active':''}" href="${href('m0')}"><span class="pm-idx">01</span><div><strong>Режим работы</strong><span>Когда хватит чата или workflow, а когда нужен агент</span></div><span class="pm-badge">M0–M1</span></a>
-    <a class="pm-step ${completed('m0')&&!completed('m2')?'is-active':''}" href="${href('m2')}"><span class="pm-idx">02</span><div><strong>Спецификация и границы</strong><span>Права инструментов, чекпоинты и критерии готовности</span></div><span class="pm-badge">M2–M3</span></a>
-    <a class="pm-step ${completed('m2')&&!completed('m5')?'is-active':''}" href="${href('m4')}"><span class="pm-idx">03</span><div><strong>Стоимость, кейсы, память</strong><span>Цена принятого результата, 6 проб и слои памяти</span></div><span class="pm-badge">M4–M6</span></a>
-    <a class="pm-step ${completed('m5')?'is-active':''}" href="${href('m7')}"><span class="pm-idx">04</span><div><strong>Пилот с доказательствами</strong><span>Одинаковые тесты, трассы до/после и выбор простой схемы</span></div><span class="pm-badge">M7</span></a>
-   </div>
+  ${academyStoryCards()}
   </div>
+  ${academyStoryStage()}
  </section>
 
  <section class="route-band" aria-label="Прогресс и текущий этап">
@@ -3197,6 +3251,7 @@ function pageNotes(){
 function emptyPage(msg,label,url){return `<div class="empty"><h2>${esc(msg)}</h2><a href="${url}" class="btn">${esc(label)} ${ic('arrow',16)}</a></div>`}
 
 function render(preserveScroll=false){
+ academyStoryCleanup();academyStoryCleanup=()=>{};
  stopSimPlay();
  setMobileMenu(false);
  if(location.hash&&location.hash!=='#maincontent')ui.lastHash=location.hash;
@@ -3219,6 +3274,7 @@ function render(preserveScroll=false){
  if(r.name==='библиотека'){window.__filter='Все';updateLibrary()}
  document.title=(r.name==='материал'?getItem(r.id)?.title:({'главная':'Обзор','программа':'Мой курс','дополнения':'Инженерный трек','маршрут':'План обучения','практика':'Проверки Hermes','библиотека':'Библиотека','заметки':'Мои заметки',[READINESS_ROUTE]:READINESS_TITLE})[r.name]||'Курс')+' · Академия ИИ-агентов';
  if(!preserveScroll)window.scrollTo({top:0,behavior:'instant'});
+ if(r.name==='главная')mountAcademyStory();
 }
 
 function simFocusSelector(el){
